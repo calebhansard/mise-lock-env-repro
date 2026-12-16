@@ -1,0 +1,4 @@
+# Base config: every environment also loads this file.
+[tools]
+jq = "latest"
+"pipx:cowsay" = "latest"

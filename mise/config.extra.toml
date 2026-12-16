@@ -1,0 +1,3 @@
+# An environment, selected with MISE_ENV=extra. Its tools are locked in mise.extra.lock.
+[tools]
+yq = "latest"
