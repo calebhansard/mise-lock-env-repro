@@ -3,11 +3,12 @@
 lockfile_version = 5
 
 [[tools.yq]]
-version = "4.44.1"
+version = "4.55.1"
 backend = "aqua:mikefarah/yq"
-specifiers = ["4.44.1"]
+specifiers = ["latest"]
 
 [tools.yq."platforms.linux-x64"]
-checksum = "sha512:17afc44c559cc214e259779e101449112703ba1a5d21bcb42b4f973e5cda2cd8e6f5ec62ae51410a3dc8dfdeef150127e651e361d0933a60cfc398df0e256fb8"
-url = "https://github.com/mikefarah/yq/releases/download/v4.44.1/yq_linux_amd64"
-url_api = "https://api.github.com/repos/mikefarah/yq/releases/assets/167414618"
+checksum = "sha256:6e92be74575f4a03255b0aff9f7fcba37071a26c955387d4f62ca21ed4e190e9"
+url = "https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_amd64"
+url_api = "https://api.github.com/repos/mikefarah/yq/releases/assets/872912761"
+provenance = "cosign"
